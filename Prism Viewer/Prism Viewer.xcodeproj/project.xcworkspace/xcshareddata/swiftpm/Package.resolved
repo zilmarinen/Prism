@@ -1,0 +1,24 @@
+{
+  "originHash" : "08eacbc5b520d6b7c263d575fc35aabcf67ea4d527e905fbfb4e41134dac780a",
+  "pins" : [
+    {
+      "identity" : "deltille",
+      "kind" : "remoteSourceControl",
+      "location" : "git@github.com:zilmarinen/Deltille.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "1e2dfe7b1517ede73c8109c6a40815a2ea436322"
+      }
+    },
+    {
+      "identity" : "euclid",
+      "kind" : "remoteSourceControl",
+      "location" : "git@github.com:nicklockwood/Euclid.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "0409eab36ce4e726e5c66f8885500fb97b030994"
+      }
+    }
+  ],
+  "version" : 3
+}
